@@ -1,0 +1,34 @@
+[
+  {
+    "name": "Aug0_offline",
+    "mode": "offline",
+    "val_acc": 0.8957142857142857,
+    "test_acc": 0.9019047619047619,
+    "macro_f1": 0.9032230605331805,
+    "best_epoch": 19
+  },
+  {
+    "name": "Aug1_online_basic",
+    "mode": "online",
+    "val_acc": 0.7567567567567568,
+    "test_acc": 0.6715176715176715,
+    "macro_f1": 0.616015534904526,
+    "best_epoch": 9
+  },
+  {
+    "name": "Aug2_online_enhanced",
+    "mode": "online",
+    "val_acc": 0.6756756756756757,
+    "test_acc": 0.5987525987525988,
+    "macro_f1": 0.5207970311430519,
+    "best_epoch": 4
+  },
+  {
+    "name": "Aug3_online_randaugment",
+    "mode": "online",
+    "val_acc": 0.7775467775467776,
+    "test_acc": 0.6964656964656964,
+    "macro_f1": 0.6702506922829855,
+    "best_epoch": 17
+  }
+]

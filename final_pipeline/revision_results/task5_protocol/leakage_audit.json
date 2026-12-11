@@ -1,0 +1,19 @@
+{
+  "OLD": {
+    "test_images": 1050,
+    "train_images": 7350,
+    "val_images": 2100,
+    "distinct_image_ids": 4810,
+    "distinct_lesion_ids": 3498,
+    "image_ids_train_test": 511,
+    "image_ids_any_cross": 1095,
+    "lesion_ids_train_test": 570,
+    "lesion_ids_any_cross": 1114
+  },
+  "NEW": {
+    "test_images": 517,
+    "image_ids_train_test": 0,
+    "lesion_ids_train_test": 0,
+    "note": "verified in Task 1b (verify_v2.py): 0 image_ids and 0 lesion_ids cross any split"
+  }
+}

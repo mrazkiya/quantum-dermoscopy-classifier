@@ -1,0 +1,38 @@
+[
+  {
+    "name": "F0_no_fusion",
+    "fusion_type": "none",
+    "val_acc": 0.8752380952380953,
+    "test_acc": 0.8704761904761905,
+    "macro_f1": 0.8720539718634537,
+    "best_epoch": 24,
+    "final_alpha": NaN
+  },
+  {
+    "name": "F1_weighted_fusion",
+    "fusion_type": "weighted",
+    "val_acc": 0.8985714285714286,
+    "test_acc": 0.8904761904761904,
+    "macro_f1": 0.8908486228574147,
+    "best_epoch": 13,
+    "final_alpha": 0.5239366292953491
+  },
+  {
+    "name": "F2_concat_fusion",
+    "fusion_type": "concat",
+    "val_acc": 0.9033333333333333,
+    "test_acc": 0.9047619047619048,
+    "macro_f1": 0.906332531123627,
+    "best_epoch": 17,
+    "final_alpha": NaN
+  },
+  {
+    "name": "F3_gated_fusion",
+    "fusion_type": "gated",
+    "val_acc": 0.8833333333333333,
+    "test_acc": 0.8771428571428571,
+    "macro_f1": 0.8781632034025034,
+    "best_epoch": 21,
+    "final_alpha": NaN
+  }
+]

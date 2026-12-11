@@ -1,0 +1,21 @@
+{
+  "loader": "load_balanced_offline_v2",
+  "split_sample_sizes": {
+    "train": 10500,
+    "val": 478,
+    "test": 486
+  },
+  "distinct_originals_per_split": {
+    "train": 3846,
+    "val": 478,
+    "test": 486
+  },
+  "originals_in_multiple_splits": 0,
+  "pair_counts": {
+    "train+val": 0,
+    "train+test": 0,
+    "val+test": 0,
+    "train+val+test": 0
+  },
+  "verdict": "PASS"
+}

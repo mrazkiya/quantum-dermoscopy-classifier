@@ -1,0 +1,11 @@
+Place 1-2 sample images per class here with names:
+  sample_akiec_1.jpg
+  sample_bcc_1.jpg
+  sample_bkl_1.jpg
+  sample_df_1.jpg
+  sample_mel_1.jpg
+  sample_nv_1.jpg
+  sample_vasc_1.jpg
+
+These should be high-quality dermoscopy images from the HAM10000 test set.
+Pick images where the model predicts correctly with high confidence.

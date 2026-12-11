@@ -1,0 +1,18 @@
+Experiment: sweep_qubits_8
+Best val acc: 0.8590 @ epoch 5
+Test accuracy: 0.8562
+Macro F1: 0.8561
+
+              precision    recall  f1-score   support
+
+       akiec       0.84      0.89      0.87       160
+         bcc       0.96      0.78      0.86       158
+         bkl       0.85      0.69      0.76       154
+          df       0.86      1.00      0.92       131
+         mel       0.77      0.74      0.75       143
+          nv       0.76      0.93      0.84       160
+        vasc       1.00      0.98      0.99       144
+
+    accuracy                           0.86      1050
+   macro avg       0.86      0.86      0.86      1050
+weighted avg       0.86      0.86      0.85      1050

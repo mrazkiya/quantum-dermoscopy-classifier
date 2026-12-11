@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block title %}Predict — Skin Lesion Classifier{% endblock %}
+{% block content %}
+
+<section class="hero">
+    <h1 class="hero-title">Hybrid Quantum-Classical<br>Skin Lesion Classifier</h1>
+    <p class="hero-subtitle">Upload a dermoscopy image for AI-assisted analysis using ResNet50 + 4-Qubit QNN</p>
+    <div class="badges">
+        <span class="badge">78.4% Test Accuracy (lesion-level)</span>
+        <span class="badge">HAM10000 Dataset</span>
+        <span class="badge">7 Skin Lesion Classes</span>
+    </div>
+</section>
+
+{% if error %}
+<div class="alert alert-error">{{ error }}</div>
+{% endif %}
+
+<section class="upload-section">
+    <form action="/predict" method="post" enctype="multipart/form-data" id="predict-form">
+        <div class="upload-area" id="upload-area">
+            <div class="upload-icon">📁</div>
+            <p class="upload-text">Drag & drop a dermoscopy image here</p>
+            <p class="upload-subtext">or click to select a file</p>
+            <p class="upload-hint">Supports JPG, PNG</p>
+            <input type="file" name="image" id="file-input" accept=".jpg,.jpeg,.png" required>
+        </div>
+
+        <div id="preview-container" class="preview-container" style="display:none;">
+            <img id="preview-img" src="" alt="Preview" class="preview-img">
+            <button type="button" id="remove-btn" class="btn btn-secondary btn-sm">Remove</button>
+        </div>
+
+        <div class="form-options">
+            <label class="toggle-label">
+                <input type="checkbox" name="use_llm" value="true" id="llm-toggle">
+                Use LLM Narrative (requires API key in .env)
+            </label>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-large" id="submit-btn">
+            Analyze Image
+        </button>
+    </form>
+</section>
+
+{% endblock %}

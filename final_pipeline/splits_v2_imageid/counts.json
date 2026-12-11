@@ -1,0 +1,58 @@
+{
+  "_meta": {
+    "seed": 42,
+    "nv_cap_originals": 1500,
+    "split_ratio": "0.8 / 0.1 / 0.1 (floor on train and val)",
+    "stratified_by": "class (dx)",
+    "split_unit": "HAM10000 image_id (originals)",
+    "source_metadata": "HAM10000_metadata.csv"
+  },
+  "akiec": {
+    "originals": 327,
+    "train": 261,
+    "val": 32,
+    "test": 34
+  },
+  "bcc": {
+    "originals": 514,
+    "train": 411,
+    "val": 51,
+    "test": 52
+  },
+  "bkl": {
+    "originals": 1099,
+    "train": 879,
+    "val": 109,
+    "test": 111
+  },
+  "df": {
+    "originals": 115,
+    "train": 92,
+    "val": 11,
+    "test": 12
+  },
+  "mel": {
+    "originals": 1113,
+    "train": 890,
+    "val": 111,
+    "test": 112
+  },
+  "nv": {
+    "originals": 1500,
+    "train": 1200,
+    "val": 150,
+    "test": 150
+  },
+  "vasc": {
+    "originals": 142,
+    "train": 113,
+    "val": 14,
+    "test": 15
+  },
+  "_totals": {
+    "train": 3846,
+    "val": 478,
+    "test": 486,
+    "originals": 4810
+  }
+}

@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+{% block title %}About — Skin Lesion Classifier{% endblock %}
+{% block content %}
+
+<h1>About This Project</h1>
+
+<section class="about-section">
+    <h2>Model Architecture</h2>
+    <div class="arch-box">
+        <pre>
+Input (224×224) → ResNet50 → FC(2048→512→4)
+                                  │
+                    ┌─────────────┼──────────────┐
+                    │             │              │
+              Classical(4)   tanh×π → QNN    Classical(4)
+                                  │              │
+                           Quantum(4)            │
+                                  └──── CONCAT ──┘
+                                        │
+                                 Linear(8→7) → 7 classes
+        </pre>
+    </div>
+
+    <table class="info-table">
+        <tr><th>Property</th><th>Value</th></tr>
+        <tr><td>Test Accuracy (paper, Config I)</td><td><strong>78.41% &plusmn; 0.74</strong> (lesion-level split, 5 seeds)</td></tr>
+        <tr><td>Backbone</td><td>ResNet50 (layer1+2 frozen)</td></tr>
+        <tr><td>Quantum Circuit</td><td>4 qubits, depth=3, StronglyEntanglingLayers</td></tr>
+        <tr><td>Fusion</td><td>Concatenation (4+4=8 dim)</td></tr>
+        <tr><td>Dataset</td><td>HAM10000 (10,015 images, 7 classes)</td></tr>
+        <tr><td>Demo model</td><td>Original pipeline weights, for illustration only</td></tr>
+    </table>
+</section>
+
+<section class="about-section">
+    <h2>Dataset: HAM10000</h2>
+    <p>The HAM10000 dataset contains 10,015 dermoscopy images from 7 skin lesion categories,
+    collected from multiple sources including Austria and Queensland. It is the primary benchmark
+    for skin lesion classification research.</p>
+</section>
+
+<section class="about-section">
+    <h2>Technology Stack</h2>
+    <table class="info-table">
+        <tr><th>Component</th><th>Technology</th></tr>
+        <tr><td>Classical backbone</td><td>ResNet50 (PyTorch + torchvision)</td></tr>
+        <tr><td>Quantum circuit</td><td>PennyLane default.qubit simulator</td></tr>
+        <tr><td>Explainability</td><td>Grad-CAM (gradient-weighted activation maps)</td></tr>
+        <tr><td>Web interface</td><td>Flask + Streamlit</td></tr>
+    </table>
+</section>
+
+<div class="disclaimer-banner">⚠️ {{ disclaimer }}</div>
+
+{% endblock %}

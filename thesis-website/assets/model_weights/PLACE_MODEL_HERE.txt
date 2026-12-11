@@ -1,0 +1,3 @@
+Copy C0_no_clahe_best.pth here:
+  From: D:\thesis\final_pipeline\saved_models\C0_no_clahe_best.pth
+  To:   D:\thesis\thesis-website\assets\model_weights\C0_no_clahe_best.pth

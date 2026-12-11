@@ -1,0 +1,18 @@
+Experiment: A5_balanced
+Best val acc: 0.7667 @ epoch 30
+Test accuracy: 0.7486
+Macro F1: 0.7115
+
+              precision    recall  f1-score   support
+
+       akiec       0.90      0.81      0.85       160
+         bcc       0.83      0.89      0.86       158
+         bkl       0.25      0.01      0.01       154
+          df       0.92      0.92      0.92       131
+         mel       0.73      0.71      0.72       143
+          nv       0.47      0.93      0.63       160
+        vasc       0.99      1.00      0.99       144
+
+    accuracy                           0.75      1050
+   macro avg       0.73      0.75      0.71      1050
+weighted avg       0.72      0.75      0.70      1050

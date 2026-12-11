@@ -1,0 +1,226 @@
+[
+  {
+    "sweep": "depth_sweep",
+    "n_qubits": 4,
+    "depth": 1,
+    "noise": "noiseless",
+    "metric": "mean_all_param_grad_var",
+    "grad_var_mean": 0.016415969092082705,
+    "grad_var_std": 0.0011489514131186602,
+    "per_seed": [
+      0.015443728737605238,
+      0.01768385065846234,
+      0.01612032788018054
+    ]
+  },
+  {
+    "sweep": "depth_sweep",
+    "n_qubits": 4,
+    "depth": 1,
+    "noise": "noisy",
+    "metric": "mean_all_param_grad_var",
+    "grad_var_mean": 0.015981128310802926,
+    "grad_var_std": 0.001118516966798095,
+    "per_seed": [
+      0.01503464152304828,
+      0.017215425103246754,
+      0.01569331830611374
+    ]
+  },
+  {
+    "sweep": "depth_sweep",
+    "n_qubits": 4,
+    "depth": 2,
+    "noise": "noiseless",
+    "metric": "mean_all_param_grad_var",
+    "grad_var_mean": 0.012517113999245029,
+    "grad_var_std": 0.0014769106067594375,
+    "per_seed": [
+      0.01417805490145918,
+      0.011351648876728751,
+      0.012021638219547154
+    ]
+  },
+  {
+    "sweep": "depth_sweep",
+    "n_qubits": 4,
+    "depth": 2,
+    "noise": "noisy",
+    "metric": "mean_all_param_grad_var",
+    "grad_var_mean": 0.012185549557312393,
+    "grad_var_std": 0.0014377888857985113,
+    "per_seed": [
+      0.013802493980517172,
+      0.011050956310930051,
+      0.011703198380489952
+    ]
+  },
+  {
+    "sweep": "depth_sweep",
+    "n_qubits": 4,
+    "depth": 3,
+    "noise": "noiseless",
+    "metric": "mean_all_param_grad_var",
+    "grad_var_mean": 0.02317961520593104,
+    "grad_var_std": 0.00111009020497029,
+    "per_seed": [
+      0.022001703520820245,
+      0.024206398993837766,
+      0.023330743103135113
+    ]
+  },
+  {
+    "sweep": "depth_sweep",
+    "n_qubits": 4,
+    "depth": 3,
+    "noise": "noisy",
+    "metric": "mean_all_param_grad_var",
+    "grad_var_mean": 0.02256561295425934,
+    "grad_var_std": 0.0010806851488744467,
+    "per_seed": [
+      0.021418902840896096,
+      0.023565198380495533,
+      0.022712737641386396
+    ]
+  },
+  {
+    "sweep": "depth_sweep",
+    "n_qubits": 4,
+    "depth": 5,
+    "noise": "noiseless",
+    "metric": "mean_all_param_grad_var",
+    "grad_var_mean": 0.02189023167944314,
+    "grad_var_std": 0.0012489250896664016,
+    "per_seed": [
+      0.021774575100551374,
+      0.020703157745251555,
+      0.023192962192526496
+    ]
+  },
+  {
+    "sweep": "depth_sweep",
+    "n_qubits": 4,
+    "depth": 5,
+    "noise": "noisy",
+    "metric": "mean_all_param_grad_var",
+    "grad_var_mean": 0.021310383764739444,
+    "grad_var_std": 0.0012158424517359752,
+    "per_seed": [
+      0.021197790800115184,
+      0.020154754100093278,
+      0.022578606394009874
+    ]
+  },
+  {
+    "sweep": "depth_sweep",
+    "n_qubits": 4,
+    "depth": 7,
+    "noise": "noiseless",
+    "metric": "mean_all_param_grad_var",
+    "grad_var_mean": 0.026056553605870027,
+    "grad_var_std": 0.00027849019499465584,
+    "per_seed": [
+      0.02610308229201566,
+      0.02575772965085756,
+      0.026308848874736866
+    ]
+  },
+  {
+    "sweep": "depth_sweep",
+    "n_qubits": 4,
+    "depth": 7,
+    "noise": "noisy",
+    "metric": "mean_all_param_grad_var",
+    "grad_var_mean": 0.025366344452582835,
+    "grad_var_std": 0.0002711132991628632,
+    "per_seed": [
+      0.025411640645531024,
+      0.02507543601211196,
+      0.025611956700105527
+    ]
+  },
+  {
+    "sweep": "qubit_sweep",
+    "n_qubits": 2,
+    "depth": 3,
+    "noise": "noiseless",
+    "metric": "mean_all_param_grad_var",
+    "grad_var_mean": 0.07568707185599212,
+    "grad_var_std": 0.008682256605939697,
+    "per_seed": [
+      0.08297927041405548,
+      0.06608283025626034,
+      0.07799911489766052
+    ]
+  },
+  {
+    "sweep": "qubit_sweep",
+    "n_qubits": 2,
+    "depth": 3,
+    "noise": "noisy",
+    "metric": "mean_all_param_grad_var",
+    "grad_var_mean": 0.07368220541927928,
+    "grad_var_std": 0.008452273275400829,
+    "per_seed": [
+      0.08078124173998297,
+      0.06433236950814408,
+      0.07593300500971079
+    ]
+  },
+  {
+    "sweep": "qubit_sweep",
+    "n_qubits": 4,
+    "depth": 3,
+    "noise": "noiseless",
+    "metric": "mean_all_param_grad_var",
+    "grad_var_mean": 0.02317961520593104,
+    "grad_var_std": 0.00111009020497029,
+    "per_seed": [
+      0.022001703520820245,
+      0.024206398993837766,
+      0.023330743103135113
+    ]
+  },
+  {
+    "sweep": "qubit_sweep",
+    "n_qubits": 4,
+    "depth": 3,
+    "noise": "noisy",
+    "metric": "mean_all_param_grad_var",
+    "grad_var_mean": 0.02256561295425934,
+    "grad_var_std": 0.0010806851488744467,
+    "per_seed": [
+      0.021418902840896096,
+      0.023565198380495533,
+      0.022712737641386396
+    ]
+  },
+  {
+    "sweep": "qubit_sweep",
+    "n_qubits": 6,
+    "depth": 3,
+    "noise": "noiseless",
+    "metric": "mean_all_param_grad_var",
+    "grad_var_mean": 0.004395473205917857,
+    "grad_var_std": 0.0001743520326943615,
+    "per_seed": [
+      0.004566746641366946,
+      0.00421819758249952,
+      0.004401475393887106
+    ]
+  },
+  {
+    "sweep": "qubit_sweep",
+    "n_qubits": 6,
+    "depth": 3,
+    "noise": "noisy",
+    "metric": "mean_all_param_grad_var",
+    "grad_var_mean": 0.00427904200455392,
+    "grad_var_std": 0.00016973364107283632,
+    "per_seed": [
+      0.0044457785970018465,
+      0.004106462215426951,
+      0.004284885201232964
+    ]
+  }
+]

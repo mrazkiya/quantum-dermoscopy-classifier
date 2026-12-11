@@ -1,0 +1,96 @@
+{% extends "base.html" %}
+{% block title %}Results — Skin Lesion Classifier{% endblock %}
+{% block content %}
+
+<div class="results-header">
+    <h2>Analysis Results</h2>
+    <a href="/" class="btn btn-secondary">Analyze Another Image</a>
+</div>
+
+<div class="results-grid">
+
+    <!-- LEFT: Images -->
+    <div class="results-images">
+        <div class="image-card">
+            <h3>Original Image</h3>
+            <img src="data:image/jpeg;base64,{{ orig_b64 }}" alt="Original" class="result-img" id="orig-img">
+        </div>
+        <div class="image-card">
+            <h3>Grad-CAM Attention Map</h3>
+            <img src="data:image/jpeg;base64,{{ cam_b64 }}" alt="GradCAM" class="result-img" id="cam-img">
+            <p class="img-caption">Brighter = higher model attention</p>
+        </div>
+        <div class="toggle-row">
+            <button class="btn btn-secondary btn-sm" onclick="toggleImages()">Toggle Original / Overlay</button>
+        </div>
+    </div>
+
+    <!-- RIGHT: Results -->
+    <div class="results-info">
+        <div class="prediction-banner" style="background: {{ severity_color }};">
+            <span class="pred-class">{{ results.predicted_class_fullname }}</span>
+            <span class="pred-confidence">{{ "%.1f"|format(results.confidence * 100) }}% confidence</span>
+        </div>
+
+        <div class="prob-chart-wrapper">
+            <h3>Class Probabilities</h3>
+            <canvas id="probChart" height="200"></canvas>
+        </div>
+
+        <div class="narrative-card">
+            <h3>AI Analysis</h3>
+            <p>{{ results.narrative | replace('\n', '<br>') | safe }}</p>
+        </div>
+
+        <div class="gradcam-note">
+            <strong>Model focused on:</strong> {{ results.gradcam_region }}
+        </div>
+
+        <div class="meta-row">
+            <span>Inference: {{ results.inference_time_ms }}ms</span>
+            <span>Device: {{ results.device.upper() }}</span>
+        </div>
+    </div>
+</div>
+
+<div class="disclaimer-banner">
+    ⚠️ {{ disclaimer }}
+</div>
+
+<script>
+const probLabels = {{ prob_labels | tojson }};
+const probValues = {{ prob_values | tojson }};
+const predClass = "{{ results.predicted_class_fullname }}";
+const severityColor = "{{ severity_color }}";
+
+const colors = probLabels.map(l => l === predClass ? severityColor : "#cccccc");
+
+new Chart(document.getElementById("probChart"), {
+    type: "bar",
+    data: {
+        labels: probLabels,
+        datasets: [{
+            data: probValues,
+            backgroundColor: colors,
+            borderRadius: 4,
+        }]
+    },
+    options: {
+        indexAxis: "y",
+        plugins: { legend: { display: false } },
+        scales: {
+            x: { max: 100, title: { display: true, text: "Probability (%)" } }
+        }
+    }
+});
+
+let showingOrig = true;
+function toggleImages() {
+    const orig = document.getElementById("orig-img");
+    const cam = document.getElementById("cam-img");
+    showingOrig = !showingOrig;
+    orig.style.opacity = showingOrig ? 1 : 0.3;
+    cam.style.opacity = showingOrig ? 0.3 : 1;
+}
+</script>
+{% endblock %}

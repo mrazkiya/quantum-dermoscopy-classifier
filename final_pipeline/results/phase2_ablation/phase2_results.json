@@ -1,0 +1,66 @@
+[
+  {
+    "name": "A1_all_frozen_no_bridge",
+    "split": "unbalanced",
+    "val_acc": 0.6741400491400491,
+    "test_acc": 0.5314285714285715,
+    "macro_f1": 0.3359389770932581,
+    "best_epoch": 28
+  },
+  {
+    "name": "A2_unfreeze_l4",
+    "split": "unbalanced",
+    "val_acc": 0.8863636363636364,
+    "test_acc": 0.84,
+    "macro_f1": 0.7121334747092153,
+    "best_epoch": 29
+  },
+  {
+    "name": "A3_add_bridge",
+    "split": "unbalanced",
+    "val_acc": 0.894041769041769,
+    "test_acc": 0.8504761904761905,
+    "macro_f1": 0.7224096597374202,
+    "best_epoch": 29
+  },
+  {
+    "name": "A4_unfreeze_l3",
+    "split": "unbalanced",
+    "val_acc": 0.7681203931203932,
+    "test_acc": 0.6390476190476191,
+    "macro_f1": 0.47380508845172625,
+    "best_epoch": 26
+  },
+  {
+    "name": "A5_balanced",
+    "split": "balanced",
+    "val_acc": 0.7666666666666667,
+    "test_acc": 0.7485714285714286,
+    "macro_f1": 0.7114612261791879,
+    "best_epoch": 30
+  },
+  {
+    "name": "A6_scheduler",
+    "split": "balanced",
+    "val_acc": 0.6828571428571428,
+    "test_acc": 0.6971428571428572,
+    "macro_f1": 0.6526673825057598,
+    "best_epoch": 7
+  },
+  {
+    "name": "A7_dropout_v1",
+    "split": "balanced",
+    "val_acc": 0.8733333333333333,
+    "test_acc": 0.8771428571428571,
+    "macro_f1": 0.8776571103067573,
+    "best_epoch": 24
+  },
+  {
+    "name": "A8_fusion_v2",
+    "split": "balanced",
+    "val_acc": 0.8904761904761904,
+    "test_acc": 0.8933333333333333,
+    "macro_f1": 0.894334871506971,
+    "best_epoch": 29
+  }
+]

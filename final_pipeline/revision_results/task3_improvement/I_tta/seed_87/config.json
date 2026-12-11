@@ -1,0 +1,10 @@
+{
+  "name": "I_tta",
+  "backbone": "resnet50",
+  "unfreeze": "l234",
+  "loss": "focal",
+  "gamma": 2.0,
+  "tta": true,
+  "note": "inference-only TTA on Config D checkpoint",
+  "seed": 87
+}

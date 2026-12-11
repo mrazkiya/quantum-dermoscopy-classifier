@@ -1,0 +1,18 @@
+Experiment: A1_all_frozen_no_bridge
+Best val acc: 0.6741 @ epoch 28
+Test accuracy: 0.5314
+Macro F1: 0.3359
+
+              precision    recall  f1-score   support
+
+       akiec       0.47      0.54      0.50       160
+         bcc       0.56      0.03      0.06       158
+         bkl       0.42      0.38      0.40       154
+          df       0.51      0.83      0.63       131
+         mel       0.00      0.00      0.00       143
+          nv       0.62      0.98      0.76       304
+        vasc       0.00      0.00      0.00         0
+
+    accuracy                           0.53      1050
+   macro avg       0.37      0.40      0.34      1050
+weighted avg       0.46      0.53      0.44      1050

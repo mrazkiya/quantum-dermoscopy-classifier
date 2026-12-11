@@ -1,0 +1,18 @@
+Experiment: A4_unfreeze_l3
+Best val acc: 0.7681 @ epoch 26
+Test accuracy: 0.6390
+Macro F1: 0.4738
+
+              precision    recall  f1-score   support
+
+       akiec       0.85      0.90      0.88       160
+         bcc       0.72      0.11      0.20       158
+         bkl       0.00      0.00      0.00       154
+          df       0.52      0.98      0.68       131
+         mel       0.80      0.59      0.68       143
+          nv       0.80      0.97      0.88       304
+        vasc       0.00      0.00      0.00         0
+
+    accuracy                           0.64      1050
+   macro avg       0.53      0.51      0.47      1050
+weighted avg       0.65      0.64      0.60      1050

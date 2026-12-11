@@ -1,0 +1,65 @@
+[
+  {
+    "code": "akiec",
+    "fullname": "Actinic Keratoses",
+    "severity": "moderate",
+    "description": "Actinic keratoses are rough, scaly skin patches caused by years of sun exposure. They are considered pre-cancerous and may develop into squamous cell carcinoma if untreated. Common in fair-skinned individuals over 40.",
+    "short_description": "Pre-cancerous scaly patches from UV damage",
+    "recommendation": "Schedule a dermatology appointment for evaluation and possible biopsy. Avoid further sun exposure and use SPF 50+ sunscreen.",
+    "visual_characteristics": "Rough, scaly, or crusty patches; may be flesh-colored, pink, red, or brown; flat to slightly raised"
+  },
+  {
+    "code": "bcc",
+    "fullname": "Basal Cell Carcinoma",
+    "severity": "moderate",
+    "description": "Basal cell carcinoma is the most common form of skin cancer, arising from basal cells in the epidermis. It is usually slow-growing and rarely spreads, but requires treatment. Often caused by long-term UV exposure.",
+    "short_description": "Most common skin cancer, slow-growing",
+    "recommendation": "Seek medical evaluation promptly. Treatment is highly effective when caught early. Options include excision, Mohs surgery, or topical therapy.",
+    "visual_characteristics": "Pearly or waxy bump, flat flesh-colored or brown scar-like lesion, bleeding or scabbing sore"
+  },
+  {
+    "code": "bkl",
+    "fullname": "Benign Keratosis",
+    "severity": "low",
+    "description": "Benign keratoses (including seborrheic keratoses and solar lentigines) are non-cancerous skin growths that are extremely common in older adults. They pose no health risk but can sometimes resemble melanoma.",
+    "short_description": "Harmless non-cancerous skin growths",
+    "recommendation": "No urgent action needed. Mention during your next routine skin check. Removal is possible for cosmetic reasons.",
+    "visual_characteristics": "Waxy, warty, slightly elevated; tan, brown, or black; well-defined borders; stuck-on appearance"
+  },
+  {
+    "code": "df",
+    "fullname": "Dermatofibroma",
+    "severity": "low",
+    "description": "Dermatofibromas are benign firm nodules in the skin, most commonly found on the legs of adults. They are generally harmless and rarely require treatment unless causing discomfort.",
+    "short_description": "Benign firm skin nodules",
+    "recommendation": "No urgent action needed. Mention it during your next routine skin check. Removal is only necessary if it grows or becomes symptomatic.",
+    "visual_characteristics": "Small, hard bumps; pink to brown; may dimple inward when pinched; usually under 1cm"
+  },
+  {
+    "code": "mel",
+    "fullname": "Melanoma",
+    "severity": "high",
+    "description": "Melanoma is the most dangerous form of skin cancer, arising from melanocytes. It can spread rapidly to other organs if not detected early. Early detection and treatment dramatically improves outcomes.",
+    "short_description": "Most dangerous skin cancer — early detection critical",
+    "recommendation": "Seek immediate consultation with a dermatologist. Do not delay. Early-stage melanoma has a 98% 5-year survival rate; late-stage survival drops significantly.",
+    "visual_characteristics": "Asymmetric lesion, irregular border, multiple colors (brown/black/red/white), diameter >6mm, evolving appearance"
+  },
+  {
+    "code": "nv",
+    "fullname": "Melanocytic Nevi (Mole)",
+    "severity": "low",
+    "description": "Melanocytic nevi (common moles) are benign clusters of melanocytes. Most people have 10-40 moles. The vast majority are harmless, but changes in appearance should be monitored with the ABCDE rule.",
+    "short_description": "Common moles — usually harmless",
+    "recommendation": "Monitor regularly for changes using the ABCDE rule (Asymmetry, Border, Color, Diameter, Evolution). Annual skin checks recommended.",
+    "visual_characteristics": "Round/oval, uniform brown or tan, smooth border, typically <6mm, stable over time"
+  },
+  {
+    "code": "vasc",
+    "fullname": "Vascular Lesion",
+    "severity": "low",
+    "description": "Vascular lesions involve abnormal blood vessels in the skin. They include hemangiomas, angiokeratomas, and pyogenic granulomas. Most are benign and harmless, though some may bleed or grow.",
+    "short_description": "Blood vessel lesions — usually benign",
+    "recommendation": "Consult a dermatologist if it grows, bleeds frequently, or causes discomfort. Most vascular lesions require no treatment.",
+    "visual_characteristics": "Red, purple, or blue coloration; may be flat or raised; can blanch with pressure; sometimes bleed easily"
+  }
+]

@@ -1,0 +1,18 @@
+Experiment: 1c_classical_fusion
+Best val acc: 0.8890 @ epoch 12
+Test accuracy: 0.8914
+Macro F1: 0.8926
+
+              precision    recall  f1-score   support
+
+       akiec       0.93      0.86      0.89       160
+         bcc       0.88      0.97      0.92       158
+         bkl       0.84      0.78      0.81       154
+          df       0.97      0.99      0.98       131
+         mel       0.77      0.78      0.78       143
+          nv       0.86      0.87      0.87       160
+        vasc       1.00      1.00      1.00       144
+
+    accuracy                           0.89      1050
+   macro avg       0.89      0.89      0.89      1050
+weighted avg       0.89      0.89      0.89      1050

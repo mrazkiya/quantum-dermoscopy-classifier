@@ -1,0 +1,42 @@
+# Secrets
+.env
+*.env
+!.env.example
+
+# AI assistant / editor / OS
+.claude/
+CLAUDE.md
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.egg-info/
+.venv/
+venv/
+
+# Model weights & checkpoints (distribute via GitHub Releases / Hugging Face)
+*.pth
+*.pt
+*.ckpt
+
+# Datasets (HAM10000 is CC BY-NC 4.0 — download from the source)
+MNIST10000/
+**/dataset_raw/
+**/dataset_augmented*/
+final_pipeline/saved_models/
+
+# Logs & build outputs
+*.log
+logs/
+final_pipeline/paper/*.pdf
+final_pipeline/paper/*.docx
+*.aux
+*.bbl
+*.blg
+*.out
+*.synctex.gz

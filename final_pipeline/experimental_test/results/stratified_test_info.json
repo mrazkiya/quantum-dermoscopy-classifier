@@ -1,0 +1,16 @@
+{
+  "stratified_seed": 99,
+  "samples_per_class": 150,
+  "total_test_images": 1050,
+  "per_class_counts": {
+    "akiec": 150,
+    "bcc": 150,
+    "bkl": 150,
+    "df": 150,
+    "mel": 150,
+    "nv": 150,
+    "vasc": 150
+  },
+  "overlap_with_original_test": 82,
+  "from_trainval": 968
+}

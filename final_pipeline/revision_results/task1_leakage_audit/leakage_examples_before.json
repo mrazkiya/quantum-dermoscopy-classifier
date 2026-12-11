@@ -1,0 +1,285 @@
+[
+  {
+    "original_id": "ISIC_0024329",
+    "splits": [
+      "test",
+      "train",
+      "val"
+    ],
+    "files": [
+      [
+        "train",
+        "ISIC_0024329.jpg"
+      ],
+      [
+        "test",
+        "aug_1159_ISIC_0024329.jpg"
+      ],
+      [
+        "val",
+        "aug_509_ISIC_0024329.jpg"
+      ],
+      [
+        "train",
+        "aug_660_ISIC_0024329.jpg"
+      ],
+      [
+        "train",
+        "aug_902_ISIC_0024329.jpg"
+      ]
+    ]
+  },
+  {
+    "original_id": "ISIC_0024450",
+    "splits": [
+      "test",
+      "train",
+      "val"
+    ],
+    "files": [
+      [
+        "train",
+        "ISIC_0024450.jpg"
+      ],
+      [
+        "val",
+        "aug_1091_ISIC_0024450.jpg"
+      ],
+      [
+        "train",
+        "aug_481_ISIC_0024450.jpg"
+      ],
+      [
+        "test",
+        "aug_521_ISIC_0024450.jpg"
+      ],
+      [
+        "train",
+        "aug_580_ISIC_0024450.jpg"
+      ]
+    ]
+  },
+  {
+    "original_id": "ISIC_0024463",
+    "splits": [
+      "test",
+      "train",
+      "val"
+    ],
+    "files": [
+      [
+        "test",
+        "ISIC_0024463.jpg"
+      ],
+      [
+        "val",
+        "aug_1033_ISIC_0024463.jpg"
+      ],
+      [
+        "train",
+        "aug_223_ISIC_0024463.jpg"
+      ],
+      [
+        "train",
+        "aug_483_ISIC_0024463.jpg"
+      ]
+    ]
+  },
+  {
+    "original_id": "ISIC_0024511",
+    "splits": [
+      "test",
+      "train",
+      "val"
+    ],
+    "files": [
+      [
+        "test",
+        "ISIC_0024511.jpg"
+      ],
+      [
+        "val",
+        "aug_1024_ISIC_0024511.jpg"
+      ],
+      [
+        "train",
+        "aug_10_ISIC_0024511.jpg"
+      ],
+      [
+        "train",
+        "aug_248_ISIC_0024511.jpg"
+      ],
+      [
+        "val",
+        "aug_256_ISIC_0024511.jpg"
+      ]
+    ]
+  },
+  {
+    "original_id": "ISIC_0024522",
+    "splits": [
+      "train",
+      "val"
+    ],
+    "files": [
+      [
+        "train",
+        "ISIC_0024522.jpg"
+      ],
+      [
+        "train",
+        "aug_1057_ISIC_0024522.jpg"
+      ],
+      [
+        "val",
+        "aug_203_ISIC_0024522.jpg"
+      ],
+      [
+        "val",
+        "aug_469_ISIC_0024522.jpg"
+      ],
+      [
+        "val",
+        "aug_472_ISIC_0024522.jpg"
+      ]
+    ]
+  },
+  {
+    "original_id": "ISIC_0024575",
+    "splits": [
+      "test",
+      "train"
+    ],
+    "files": [
+      [
+        "test",
+        "ISIC_0024575.jpg"
+      ],
+      [
+        "train",
+        "aug_1108_ISIC_0024575.jpg"
+      ],
+      [
+        "train",
+        "aug_784_ISIC_0024575.jpg"
+      ],
+      [
+        "train",
+        "aug_988_ISIC_0024575.jpg"
+      ]
+    ]
+  },
+  {
+    "original_id": "ISIC_0024579",
+    "splits": [
+      "test",
+      "train",
+      "val"
+    ],
+    "files": [
+      [
+        "val",
+        "ISIC_0024579.jpg"
+      ],
+      [
+        "test",
+        "aug_194_ISIC_0024579.jpg"
+      ],
+      [
+        "val",
+        "aug_249_ISIC_0024579.jpg"
+      ],
+      [
+        "test",
+        "aug_280_ISIC_0024579.jpg"
+      ],
+      [
+        "val",
+        "aug_751_ISIC_0024579.jpg"
+      ]
+    ]
+  },
+  {
+    "original_id": "ISIC_0024654",
+    "splits": [
+      "train",
+      "val"
+    ],
+    "files": [
+      [
+        "val",
+        "ISIC_0024654.jpg"
+      ],
+      [
+        "train",
+        "aug_297_ISIC_0024654.jpg"
+      ],
+      [
+        "train",
+        "aug_411_ISIC_0024654.jpg"
+      ],
+      [
+        "val",
+        "aug_443_ISIC_0024654.jpg"
+      ],
+      [
+        "train",
+        "aug_447_ISIC_0024654.jpg"
+      ]
+    ]
+  },
+  {
+    "original_id": "ISIC_0024710",
+    "splits": [
+      "train",
+      "val"
+    ],
+    "files": [
+      [
+        "train",
+        "ISIC_0024710.jpg"
+      ],
+      [
+        "val",
+        "aug_1001_ISIC_0024710.jpg"
+      ],
+      [
+        "train",
+        "aug_1067_ISIC_0024710.jpg"
+      ],
+      [
+        "val",
+        "aug_1115_ISIC_0024710.jpg"
+      ],
+      [
+        "train",
+        "aug_124_ISIC_0024710.jpg"
+      ]
+    ]
+  },
+  {
+    "original_id": "ISIC_0024771",
+    "splits": [
+      "test",
+      "train"
+    ],
+    "files": [
+      [
+        "test",
+        "ISIC_0024771.jpg"
+      ],
+      [
+        "train",
+        "aug_296_ISIC_0024771.jpg"
+      ],
+      [
+        "train",
+        "aug_321_ISIC_0024771.jpg"
+      ],
+      [
+        "train",
+        "aug_418_ISIC_0024771.jpg"
+      ]
+    ]
+  }
+]

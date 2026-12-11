@@ -1,0 +1,18 @@
+Experiment: Aug1_online_basic
+Best val acc: 0.7568 @ epoch 9
+Test accuracy: 0.6715
+Macro F1: 0.6160
+
+              precision    recall  f1-score   support
+
+       akiec       0.39      0.32      0.35        22
+         bcc       0.52      0.87      0.65        47
+         bkl       0.76      0.55      0.64       121
+          df       0.78      0.54      0.64        13
+         mel       0.73      0.43      0.54       103
+          nv       0.71      0.89      0.79       163
+        vasc       0.55      1.00      0.71        12
+
+    accuracy                           0.67       481
+   macro avg       0.63      0.66      0.62       481
+weighted avg       0.69      0.67      0.66       481

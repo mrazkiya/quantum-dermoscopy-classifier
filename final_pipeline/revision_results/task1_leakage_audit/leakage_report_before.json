@@ -1,0 +1,17 @@
+{
+  "loader": "load_balanced_offline",
+  "split_sizes": {
+    "train": 7350,
+    "val": 2100,
+    "test": 1050,
+    "total": 10500
+  },
+  "distinct_originals": 4810,
+  "originals_in_multiple_splits": 1095,
+  "straddle_train_test": 511,
+  "straddle_train_val": 825,
+  "straddle_val_test": 335,
+  "in_all_three_splits": 288,
+  "augmented_files_implicated": 5858,
+  "verdict": "FAIL"
+}

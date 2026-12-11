@@ -1,0 +1,7 @@
+VERDICT: Config I lesion-level numbers CONFIRMED (not leaked).
+  pooled per-seed mean acc = 78.41%  (overall pooled acc 78.41%)
+  macro F1 (pooled) = 0.8048   macro recall = 0.7845   macro precision = 0.8372
+  melanoma recall (pooled) = 67.02%  [63.1-70.8]
+  macro AUC-ROC (OVR) = 0.9644
+  cross-check vs manuscript: acc target ~78.4% (aggregate.json acc_mean 0.7841), macro F1 ~0.80.
+  Files: per_class_metrics_configI.{csv,json}, confusion_matrix_configI.png, confusion_counts_configI.csv, roc_configI.png, training_history_configI.png, pooled_probs.npy, pooled_labels.npy, per_seed/.

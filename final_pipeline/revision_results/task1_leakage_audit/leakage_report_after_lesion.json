@@ -1,0 +1,40 @@
+{
+  "loader": "load_balanced_offline_v2",
+  "split_unit": "HAM10000 lesion_id",
+  "split_sample_sizes": {
+    "train": 10503,
+    "val": 522,
+    "test": 517
+  },
+  "image_id_level": {
+    "distinct_per_split": {
+      "train": 4152,
+      "val": 522,
+      "test": 517
+    },
+    "image_ids_in_multiple_splits": 0,
+    "pair_counts": {
+      "train+val": 0,
+      "train+test": 0,
+      "val+test": 0,
+      "train+val+test": 0
+    },
+    "verdict": "PASS"
+  },
+  "lesion_id_level": {
+    "distinct_per_split": {
+      "train": 2851,
+      "val": 353,
+      "test": 363
+    },
+    "lesion_ids_in_multiple_splits": 0,
+    "pair_counts": {
+      "train+val": 0,
+      "train+test": 0,
+      "val+test": 0,
+      "train+val+test": 0
+    },
+    "verdict": "PASS"
+  },
+  "overall_verdict": "PASS"
+}

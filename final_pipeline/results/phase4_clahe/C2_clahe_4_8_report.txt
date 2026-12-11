@@ -1,0 +1,18 @@
+Experiment: C2_clahe_4_8
+Best val acc: 0.9229 @ epoch 26
+Test accuracy: 0.9324
+Macro F1: 0.9332
+
+              precision    recall  f1-score   support
+
+       akiec       0.95      0.97      0.96       160
+         bcc       0.97      0.97      0.97       158
+         bkl       0.87      0.86      0.87       154
+          df       1.00      1.00      1.00       131
+         mel       0.86      0.83      0.84       143
+          nv       0.89      0.89      0.89       160
+        vasc       0.99      1.00      1.00       144
+
+    accuracy                           0.93      1050
+   macro avg       0.93      0.93      0.93      1050
+weighted avg       0.93      0.93      0.93      1050

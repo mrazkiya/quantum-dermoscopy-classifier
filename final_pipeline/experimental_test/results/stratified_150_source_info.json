@@ -1,0 +1,44 @@
+{
+  "samples_per_class": 150,
+  "total": 1050,
+  "total_from_test": 1018,
+  "total_from_val": 32,
+  "total_from_train": 0,
+  "per_class": {
+    "akiec": {
+      "total": 150,
+      "from_test": 150,
+      "from_val": 0
+    },
+    "bcc": {
+      "total": 150,
+      "from_test": 150,
+      "from_val": 0
+    },
+    "bkl": {
+      "total": 150,
+      "from_test": 150,
+      "from_val": 0
+    },
+    "df": {
+      "total": 150,
+      "from_test": 131,
+      "from_val": 19
+    },
+    "mel": {
+      "total": 150,
+      "from_test": 143,
+      "from_val": 7
+    },
+    "nv": {
+      "total": 150,
+      "from_test": 150,
+      "from_val": 0
+    },
+    "vasc": {
+      "total": 150,
+      "from_test": 144,
+      "from_val": 6
+    }
+  }
+}

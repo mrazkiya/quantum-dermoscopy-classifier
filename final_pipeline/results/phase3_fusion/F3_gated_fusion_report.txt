@@ -1,0 +1,18 @@
+Experiment: F3_gated_fusion
+Best val acc: 0.8833 @ epoch 21
+Test accuracy: 0.8771
+Macro F1: 0.8782
+
+              precision    recall  f1-score   support
+
+       akiec       0.88      0.93      0.90       160
+         bcc       0.82      0.92      0.87       158
+         bkl       0.80      0.73      0.77       154
+          df       0.98      1.00      0.99       131
+         mel       0.77      0.74      0.76       143
+          nv       0.89      0.84      0.86       160
+        vasc       1.00      1.00      1.00       144
+
+    accuracy                           0.88      1050
+   macro avg       0.88      0.88      0.88      1050
+weighted avg       0.88      0.88      0.88      1050

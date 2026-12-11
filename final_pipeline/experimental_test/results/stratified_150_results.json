@@ -1,0 +1,63 @@
+{
+  "stratified_150_accuracy_pct": 94.5714,
+  "original_accuracy_pct": 94.57,
+  "difference_pp": 0.0014,
+  "total_test_images": 1050,
+  "from_test_set": 1018,
+  "from_val_set": 32,
+  "from_train_set": 0,
+  "macro_avg": {
+    "precision": 0.9459,
+    "recall": 0.9457,
+    "f1_score": 0.9455
+  },
+  "weighted_avg": {
+    "precision": 0.9459,
+    "recall": 0.9457,
+    "f1_score": 0.9455
+  },
+  "per_class": {
+    "akiec": {
+      "precision": 0.9545,
+      "recall": 0.98,
+      "f1_score": 0.9671,
+      "support": 150
+    },
+    "bcc": {
+      "precision": 0.9737,
+      "recall": 0.9867,
+      "f1_score": 0.9801,
+      "support": 150
+    },
+    "bkl": {
+      "precision": 0.9172,
+      "recall": 0.8867,
+      "f1_score": 0.9017,
+      "support": 150
+    },
+    "df": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 150
+    },
+    "mel": {
+      "precision": 0.8608,
+      "recall": 0.9067,
+      "f1_score": 0.8831,
+      "support": 150
+    },
+    "nv": {
+      "precision": 0.9214,
+      "recall": 0.86,
+      "f1_score": 0.8897,
+      "support": 150
+    },
+    "vasc": {
+      "precision": 0.9934,
+      "recall": 1.0,
+      "f1_score": 0.9967,
+      "support": 150
+    }
+  }
+}

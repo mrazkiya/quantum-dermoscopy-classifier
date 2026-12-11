@@ -1,0 +1,12 @@
+Copy these figures here from D:\thesis\final_pipeline\results\:
+
+1. Training history:
+   results/phase4_clahe/C0_no_clahe_training_history.png  →  training_history.png
+
+2. Confusion matrices:
+   results/phase4_clahe/C0_no_clahe_confusion_matrix.png  →  confusion_matrix.png
+   (for test confusion matrix, look in phase4_clahe/ for a test variant)
+
+3. Grad-CAM examples:
+   results/phase7_gradcam/gradcam_all_classes.png  →  gradcam_all_classes.png
+   results/phase7_gradcam/gradcam_v1_vs_v2.png     →  gradcam_v1_vs_v2.png

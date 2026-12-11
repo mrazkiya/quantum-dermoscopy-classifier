@@ -1,0 +1,18 @@
+Experiment: F2_concat_fusion
+Best val acc: 0.9033 @ epoch 17
+Test accuracy: 0.9048
+Macro F1: 0.9063
+
+              precision    recall  f1-score   support
+
+       akiec       0.92      0.91      0.91       160
+         bcc       0.92      0.97      0.94       158
+         bkl       0.84      0.79      0.81       154
+          df       1.00      1.00      1.00       131
+         mel       0.82      0.85      0.83       143
+          nv       0.86      0.84      0.85       160
+        vasc       0.99      1.00      0.99       144
+
+    accuracy                           0.90      1050
+   macro avg       0.91      0.91      0.91      1050
+weighted avg       0.90      0.90      0.90      1050

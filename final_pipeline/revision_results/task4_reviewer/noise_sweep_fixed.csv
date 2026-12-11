@@ -1,0 +1,17 @@
+sweep,n_qubits,depth,noise,metric,grad_var_mean,grad_var_std
+depth_sweep,4,1,noiseless,mean_all_param_grad_var,1.641597e-02,1.148951e-03
+depth_sweep,4,1,noisy,mean_all_param_grad_var,1.598113e-02,1.118517e-03
+depth_sweep,4,2,noiseless,mean_all_param_grad_var,1.251711e-02,1.476911e-03
+depth_sweep,4,2,noisy,mean_all_param_grad_var,1.218555e-02,1.437789e-03
+depth_sweep,4,3,noiseless,mean_all_param_grad_var,2.317962e-02,1.110090e-03
+depth_sweep,4,3,noisy,mean_all_param_grad_var,2.256561e-02,1.080685e-03
+depth_sweep,4,5,noiseless,mean_all_param_grad_var,2.189023e-02,1.248925e-03
+depth_sweep,4,5,noisy,mean_all_param_grad_var,2.131038e-02,1.215842e-03
+depth_sweep,4,7,noiseless,mean_all_param_grad_var,2.605655e-02,2.784902e-04
+depth_sweep,4,7,noisy,mean_all_param_grad_var,2.536634e-02,2.711133e-04
+qubit_sweep,2,3,noiseless,mean_all_param_grad_var,7.568707e-02,8.682257e-03
+qubit_sweep,2,3,noisy,mean_all_param_grad_var,7.368221e-02,8.452273e-03
+qubit_sweep,4,3,noiseless,mean_all_param_grad_var,2.317962e-02,1.110090e-03
+qubit_sweep,4,3,noisy,mean_all_param_grad_var,2.256561e-02,1.080685e-03
+qubit_sweep,6,3,noiseless,mean_all_param_grad_var,4.395473e-03,1.743520e-04
+qubit_sweep,6,3,noisy,mean_all_param_grad_var,4.279042e-03,1.697336e-04

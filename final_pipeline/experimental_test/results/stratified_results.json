@@ -1,0 +1,8 @@
+{
+  "stratified_accuracy_pct": 97.5238,
+  "original_accuracy_pct": 94.57,
+  "difference_pp": 2.9538,
+  "total_test_images": 1050,
+  "samples_per_class": 150,
+  "stratified_seed": 99
+}

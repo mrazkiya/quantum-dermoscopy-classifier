@@ -1,0 +1,18 @@
+Experiment: 1b_classical_mlp
+Best val acc: 0.6495 @ epoch 29
+Test accuracy: 0.6610
+Macro F1: 0.5711
+
+              precision    recall  f1-score   support
+
+       akiec       0.88      0.94      0.91       160
+         bcc       0.88      0.92      0.90       158
+         bkl       0.29      0.05      0.09       154
+          df       1.00      0.01      0.02       131
+         mel       0.45      0.76      0.56       143
+          nv       0.82      0.85      0.84       160
+        vasc       0.52      1.00      0.69       144
+
+    accuracy                           0.66      1050
+   macro avg       0.69      0.65      0.57      1050
+weighted avg       0.69      0.66      0.59      1050

@@ -1,0 +1,14 @@
+{
+  "offline": {
+    "grad_norm_mean": 0.04351247437686349,
+    "grad_norm_std": 0.01999615664441622,
+    "grad_var_mean": 6.206120111471592e-05,
+    "mean_cross_seed_var_of_norm": 0.00015337516296484076
+  },
+  "online": {
+    "grad_norm_mean": 0.05396268354263157,
+    "grad_norm_std": 0.02475762601285973,
+    "grad_var_mean": 9.57113680991976e-05,
+    "mean_cross_seed_var_of_norm": 0.00037451845948397914
+  }
+}

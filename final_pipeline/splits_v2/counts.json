@@ -1,0 +1,111 @@
+{
+  "_meta": {
+    "seed": 42,
+    "nv_cap_lesions": 1500,
+    "split_ratio": "0.8 / 0.1 / 0.1 (floor on train and val)",
+    "stratified_by": "class (dx)",
+    "split_unit": "HAM10000 lesion_id",
+    "source_metadata": "HAM10000_metadata.csv",
+    "lesion_counts_per_split": {
+      "train": {
+        "akiec": 182,
+        "bcc": 261,
+        "bkl": 581,
+        "df": 58,
+        "mel": 491,
+        "nv": 1200,
+        "vasc": 78
+      },
+      "val": {
+        "akiec": 22,
+        "bcc": 32,
+        "bkl": 72,
+        "df": 7,
+        "mel": 61,
+        "nv": 150,
+        "vasc": 9
+      },
+      "test": {
+        "akiec": 24,
+        "bcc": 34,
+        "bkl": 74,
+        "df": 8,
+        "mel": 62,
+        "nv": 150,
+        "vasc": 11
+      }
+    },
+    "cross_class_lesions": 0
+  },
+  "akiec": {
+    "lesions_total": 228,
+    "lesions_train": 182,
+    "lesions_val": 22,
+    "lesions_test": 24,
+    "images_train": 259,
+    "images_val": 31,
+    "images_test": 37
+  },
+  "bcc": {
+    "lesions_total": 327,
+    "lesions_train": 261,
+    "lesions_val": 32,
+    "lesions_test": 34,
+    "images_train": 407,
+    "images_val": 55,
+    "images_test": 52
+  },
+  "bkl": {
+    "lesions_total": 727,
+    "lesions_train": 581,
+    "lesions_val": 72,
+    "lesions_test": 74,
+    "images_train": 886,
+    "images_val": 105,
+    "images_test": 108
+  },
+  "df": {
+    "lesions_total": 73,
+    "lesions_train": 58,
+    "lesions_val": 7,
+    "lesions_test": 8,
+    "images_train": 96,
+    "images_val": 10,
+    "images_test": 9
+  },
+  "mel": {
+    "lesions_total": 614,
+    "lesions_train": 491,
+    "lesions_val": 61,
+    "lesions_test": 62,
+    "images_train": 887,
+    "images_val": 112,
+    "images_test": 114
+  },
+  "nv": {
+    "lesions_total": 1500,
+    "lesions_train": 1200,
+    "lesions_val": 150,
+    "lesions_test": 150,
+    "images_train": 1503,
+    "images_val": 195,
+    "images_test": 183
+  },
+  "vasc": {
+    "lesions_total": 98,
+    "lesions_train": 78,
+    "lesions_val": 9,
+    "lesions_test": 11,
+    "images_train": 114,
+    "images_val": 14,
+    "images_test": 14
+  },
+  "_totals": {
+    "lesions_train": 2851,
+    "lesions_val": 353,
+    "lesions_test": 363,
+    "images_train": 4152,
+    "images_val": 522,
+    "images_test": 517
+  }
+}

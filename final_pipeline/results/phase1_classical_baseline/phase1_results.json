@@ -1,0 +1,65 @@
+[
+  {
+    "name": "1a_classical_linear",
+    "quantum": false,
+    "fusion": false,
+    "val_acc": 0.8885714285714286,
+    "test_acc": 0.8904761904761904,
+    "macro_f1": 0.8905704113039243,
+    "best_epoch": 23
+  },
+  {
+    "name": "1b_classical_mlp",
+    "quantum": false,
+    "fusion": false,
+    "val_acc": 0.6495238095238095,
+    "test_acc": 0.660952380952381,
+    "macro_f1": 0.5710875784082897,
+    "best_epoch": 29
+  },
+  {
+    "name": "1c_classical_fusion",
+    "quantum": false,
+    "fusion": true,
+    "val_acc": 0.8890476190476191,
+    "test_acc": 0.8914285714285715,
+    "macro_f1": 0.8925607007886496,
+    "best_epoch": 12
+  },
+  {
+    "name": "1d_quantum_v1_no_fusion",
+    "quantum": true,
+    "fusion": false,
+    "val_acc": 0.8752380952380953,
+    "test_acc": 0.8704761904761905,
+    "macro_f1": 0.8720539718634537,
+    "best_epoch": 24
+  },
+  {
+    "name": "1e_quantum_v2_weighted",
+    "quantum": true,
+    "fusion": true,
+    "val_acc": 0.8985714285714286,
+    "test_acc": 0.8904761904761904,
+    "macro_f1": 0.8908486228574147,
+    "best_epoch": 13
+  },
+  {
+    "name": "1e_quantum_v2_concat_BEST",
+    "quantum": true,
+    "fusion": true,
+    "val_acc": 0.9033333333333333,
+    "test_acc": 0.9047619047619048,
+    "macro_f1": 0.906332531123627,
+    "best_epoch": 17
+  },
+  {
+    "name": "1e_quantum_v2_gated",
+    "quantum": true,
+    "fusion": true,
+    "val_acc": 0.8833333333333333,
+    "test_acc": 0.8771428571428571,
+    "macro_f1": 0.8781632034025034,
+    "best_epoch": 21
+  }
+]

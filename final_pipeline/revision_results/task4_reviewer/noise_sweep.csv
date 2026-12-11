@@ -1,0 +1,17 @@
+sweep,n_qubits,depth,noise,grad_var_mean,grad_var_std
+depth_sweep,4,1,noiseless,6.298290e-33,1.272007e-33
+depth_sweep,4,1,noisy,1.133588e-32,2.555706e-33
+depth_sweep,4,2,noiseless,7.236570e-03,2.945711e-03
+depth_sweep,4,2,noisy,7.044881e-03,2.867682e-03
+depth_sweep,4,3,noiseless,1.147505e-02,4.128851e-03
+depth_sweep,4,3,noisy,1.117109e-02,4.019482e-03
+depth_sweep,4,5,noiseless,1.721985e-02,2.620405e-03
+depth_sweep,4,5,noisy,1.676372e-02,2.550994e-03
+depth_sweep,4,7,noiseless,1.441603e-02,6.456616e-03
+depth_sweep,4,7,noisy,1.403416e-02,6.285588e-03
+qubit_sweep,2,3,noiseless,7.481418e-02,9.143685e-03
+qubit_sweep,2,3,noisy,7.283243e-02,8.901479e-03
+qubit_sweep,4,3,noiseless,1.147505e-02,4.128851e-03
+qubit_sweep,4,3,noisy,1.117109e-02,4.019482e-03
+qubit_sweep,6,3,noiseless,1.115523e-03,2.222165e-04
+qubit_sweep,6,3,noisy,1.085974e-03,2.163302e-04
